@@ -11,7 +11,7 @@ LICENSE="BSD-2"
 SLOT="0"
 KEYWORDS="~amd64"
 
-DEPEND=""
+DEPEND=">=dev-libs/openssl-1.1.1:="
 RDEPEND="${DEPEND}"
 BDEPEND=""
 
