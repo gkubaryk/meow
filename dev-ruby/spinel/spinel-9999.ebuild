@@ -36,7 +36,7 @@ src_compile() {
 
 # this seems gross but the official makefile is grosser at the time of this writing
 src_install() {
-	dobin bin/spinel{,-doctor,-flatten,-reduce}
+	dobin bin/spinel{,-doctor,-flatten,-reduce,-diff,-bisect,-cext-build}
 	dobin bin/spin
 	dolib.a lib/libspinel_rt.a
 	#doheader lib/sp_{bigint,runtime}.h
