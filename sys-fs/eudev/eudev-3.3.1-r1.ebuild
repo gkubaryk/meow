@@ -44,6 +44,7 @@ RDEPEND="
 	acct-group/render
 	acct-group/audio
 	acct-group/cdrom
+	acct-group/clock
 	acct-group/dialout
 	acct-group/disk
 	acct-group/floppy
